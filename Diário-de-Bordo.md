@@ -2,4 +2,13 @@ o grupo deve apresentar semanalmente um relato da atividade do grupo. O relato p
 
 OBS: organize o diário para que não se misture com a documentação. de preferência, coloque-o em outra página.
 
-**FORMATACAO NO GIT:** https://help.github.com/articles/basic-writing-and-formatting-syntax/
+
+
+
+
+
+
+
+>FORMATACAO NO GIT: 
+
+https://help.github.com/articles/basic-writing-and-formatting-syntax/
