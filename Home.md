@@ -5,8 +5,8 @@ Trabalho desenvolvido durante as disciplinas de:
 
 
 **INTEGRANTES DO GRUPO:** 
-- Nome integrante 1
-- Nome integrante 2<br>
+- Henrique Santana
+- Jordan Lyrio<br>
 
         
 #Sumário
