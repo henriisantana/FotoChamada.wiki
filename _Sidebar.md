@@ -1,1 +1,1 @@
-copyright ©  Foto Chamada
+Foto Chamada
