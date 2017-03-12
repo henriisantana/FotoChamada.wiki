@@ -2,10 +2,13 @@
 ###2.1  Projeto Arquitetural 
 ####2.1.1   Plataforma de Implementação e Tecnologias
 > Visual Studio 2015
+
 Plataforma de desenvolvimento para aplicações em C#.
 > Face API - Microsoft Cognitive Services
+
 API para reconhecimento de características através da face.
-> MongoDB 
+> MongoDB
+
 A API retorna um JSON com as informações do usuário, a princípio o MongoDB seria a melhor solução para o armazenamento dos dados.
 
 ####2.1.2   Atributos de Qualidade e Táticas
