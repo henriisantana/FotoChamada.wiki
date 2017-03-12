@@ -1,12 +1,19 @@
 ##2.    Projeto de Sistemas:
 ###2.1  Projeto Arquitetural 
 ####2.1.1   Plataforma de Implementação e Tecnologias
-descrever tecnologias usadas no sistema, justificando cada uma delas com base no contexto
+> Visual Studio 2015
+Plataforma de desenvolvimento para aplicações em C#.
+> Face API - Microsoft Cognitive Services
+API para reconhecimento de características através da face.
+> MongoDB 
+A API retorna um JSON com as informações do usuário, a princípio o MongoDB seria a melhor solução para o armazenamento dos dados.
 
 ####2.1.2   Atributos de Qualidade e Táticas
  CATEGORIAS | RNF'S | TÁTICAS | 
 | --- | --- | --- |
-| Facilidade de Operação | RNF03, RNF08| Prover ao usuário a capacidade de entrar com comandos que permitam operar o sistema de modo mais eficiente. Para tal, as interfaces do sistema devem permitir, sempre que possível, a entrada por meio de seleção ou leitura de código de barras ao invés da digitação de campos. | 
+| Usabilidade | RNF01| Prover ao professor a capacidade de utilizar o sistema de forma mais eficiente. Para tal, a interface deverá ser menos poluída possível e atender diretamente seu propósito, com botões auto explicativos e em pontos estratégicos. | 
+| Confiabilidade | RNF03| Prover técnicas de recuperação a falhas. O sistema deve tratar possíveis falhas que venha a ocorrer após a captura de imagens pelo dispositivo local. | 
+| Segurança| RNF02,RN01| Prover de recursos de autenticação de usuário, através de login e senha para assegurar e armazenar os dados. O sistema deverá ter como tela inicial a obrigatoriedade de autenticação do usuário, para assim acessar os recursos do sistema. | 
 
 
 ####2.1.3   Arquitetura de Software
