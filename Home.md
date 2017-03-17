@@ -1,6 +1,6 @@
 # TRABALHO INTEGRADO: Foto Chamada
 
-Trabalho desenvolvido durante as disciplinas de:
+**Trabalho desenvolvido durante as disciplinas de:**
 - Projeto de Sistemas
 
 
