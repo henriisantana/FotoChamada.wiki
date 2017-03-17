@@ -1,6 +1,6 @@
-##2.    Projeto de Sistemas:
-###2.1  Projeto Arquitetural 
-####2.1.1   Plataforma de Implementação e Tecnologias
+## 2. Projeto de Sistemas:
+### 2.1 Projeto Arquitetural 
+#### 2.1.1 Plataforma de Implementação e Tecnologias
 > Visual Studio 2015
 
 Plataforma de desenvolvimento para aplicações em C#.
@@ -11,7 +11,8 @@ API para reconhecimento de características através da face.
 
 A API retorna um JSON com as informações do usuário, a princípio o MongoDB seria a melhor solução para o armazenamento dos dados.
 
-####2.1.2   Atributos de Qualidade e Táticas
+#### 2.1.2 Atributos de Qualidade e Táticas
+
  CATEGORIAS | RNF'S | TÁTICAS | 
 | --- | --- | --- |
 | Usabilidade | RNF01| Prover ao professor a capacidade de utilizar o sistema de forma mais eficiente. Para tal, a interface deverá ser menos poluída possível e atender diretamente seu propósito, com botões auto explicativos e em pontos estratégicos. | 
@@ -19,18 +20,18 @@ A API retorna um JSON com as informações do usuário, a princípio o MongoDB s
 | Segurança| RNF02,RN01| Prover de recursos de autenticação de usuário, através de login e senha para assegurar e armazenar os dados. O sistema deverá ter como tela inicial a obrigatoriedade de autenticação do usuário, para assim acessar os recursos do sistema. | 
 
 
-####2.1.3   Arquitetura de Software
-apresentar diagrama UML da arquitetura do sistema. justificar as decisões tomadas.
+#### 2.1.3 Arquitetura de Software
+-apresentar diagrama UML da arquitetura do sistema. justificar as decisões tomadas.
 
-###2.2. Projeto Detalhado
+### 2.2. Projeto Detalhado
 OBS: repetir as seções abaixo para cada subsistema
-####2.2.1.   Projeto da Lógica de Negócio
-#####Projeto do Domínio
+#### 2.2.1.   Projeto da Lógica de Negócio
+##### Projeto do Domínio
 apresentar diagrama de classes do domínio
-#####Projeto da Aplicação
+##### Projeto da Aplicação
 apresentar diagramas de sequência e mapeamento dos casos de uso para classes
-####2.2.2.  Projeto da Interface com Usuário
-#####Projeto da Visão
+#### 2.2.2. Projeto da Interface com Usuário
+##### Projeto da Visão
 apresentar protótipos de telas e diagramas de classes UML (caso realizado)
 OBS: Essa visão não tem nada a ver com Views de Banco de Dados
 
@@ -39,14 +40,14 @@ __OBS DE BD2__: neste ponto a codificação não e necessária, somente as ideia
 Sugestão: https://balsamiq.com/products/mockups/<br>
 
 ![Alt text](https://github.com/discipbd2/topicos-trabalho/blob/master/balsamiq.png?raw=true "Title")
-#####Projeto da Interação Humana
+##### Projeto da Interação Humana
 apresentar diagrama de classes da IU com controladores e diagrama de sequências. Apresentar diagrama com estados de navegação.
-####2.2.3.  Projeto da Persistência de Dados
+#### 2.2.3.  Projeto da Persistência de Dados
 apresentar classes de acesso ao banco de dados. apresentar diagramas de sequência.
 
-####2.4.   Padrões
-#####Padrões Arquiteturais
-#####Padrões de Projeto
+#### 2.4.   Padrões
+##### Padrões Arquiteturais
+##### Padrões de Projeto
 
 No diagrama abaixo é destacado o padrão de projeto método fábrica que foi utilizado para melhorar a coesão e diminiuir o acoplamento entre as clases do sistema. O pode-se notar a classe FabricaDeFormatos cria os objetos FormatoPng, FormatoJpeg e FormatoGif tirando a dependencia entre a classes Main e essas classes. Vale ressaltar que o padrão utiliza um Interface Formato para diminiuir o acoplamento entre as classes.
 
