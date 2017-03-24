@@ -9,6 +9,5 @@
 - Jordan Lyrio<br>
 
         
-### Resuno
-O projeto a ser construído se baseia no desenvolvimento de um sistema capaz de identificar os alunos matrículas em determinadas disciplinas, para isso se faz necessário um cadastro prévio dos alunos e disciplinas. O objetivo é registrar a presença dos alunos através do reconhecimento facial, carregando uma imagem ou efetuando sua captura através de recursos computacionais.
-
+### Resumo
+O projeto a ser construído se baseia no desenvolvimento de um sistema capaz de identificar os alunos matriculados em uma determinada disciplina através de recursos computacionais capazes de registrar ou carregar imagens. O objetivo do algoritmo é registrar a presença dos alunos de acordo com a disciplina escolhida, gerando relatórios de presença ao final de cada período, tornando o processo mais eficiente em termos de praticidade.
