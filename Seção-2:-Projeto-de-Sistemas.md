@@ -15,6 +15,8 @@ IDE - Visual Studio 2015 | Principal plataforma de desenvolvimento para aplicaç
 | Usabilidade | RNF01| Prover ao professor a capacidade de utilizar o sistema de forma mais eficiente. Para tal, a interface deverá ser menos poluída possível e atender diretamente seu propósito, com botões auto explicativos e em pontos estratégicos. | 
 | Confiabilidade | RNF03| Prover técnicas de recuperação a falhas. O sistema deve tratar possíveis falhas que venha a ocorrer após a captura de imagens pelo dispositivo local. | 
 | Segurança| RNF02,RN01| Prover de recursos de autenticação de usuário, através de login e senha para assegurar e armazenar os dados. O sistema deverá ter como tela inicial a obrigatoriedade de autenticação do usuário, para assim acessar os recursos do sistema. | 
+| Manutenibilidade | RNF06 | Divisão do projetos em camadas para facilitar a migração de código com o objetivo de  futuramente portar o projeto para _mobile_ utilizando o _Xamarin_. Aproveitando boa parte do código, principalmente no que se refere a regras de negócio. |
+| Confiabilidade | | Por trabalhar com dois bancos de dados o sistema deve ser capaz de manter a consistência dos dados. |
 
 
 #### 2.1.3 Arquitetura de Software
@@ -29,25 +31,14 @@ apresentar diagrama de classes do domínio
 apresentar diagramas de sequência e mapeamento dos casos de uso para classes
 #### 2.2.2. Projeto da Interface com Usuário
 ##### Projeto da Visão
-Abaixo apresentamos os protótipos de telas do sistema FotoChamada <br>
+apresentar protótipos de telas e diagramas de classes UML (caso realizado)
+OBS: Essa visão não tem nada a ver com Views de Banco de Dados
 
-#### Tela de Login
-![Alt text](https://github.com/rikes/FotoChamada/blob/master/telas/Login.PNG?raw=true "Login")
+__OBS DE BD2__: neste ponto a codificação não e necessária, somente as ideias de telas devem ser criadas, o princípio aqui é pensar na criação da interface para identificar possíveis informações a serem armazenadas ou descartadas <br>
 
-#### Tela do Menu Principal
-![Alt text](https://github.com/rikes/FotoChamada/blob/master/telas/Menu.PNG?raw=true "Menu")
+Sugestão: https://balsamiq.com/products/mockups/<br>
 
-#### Tela de cadastros (Aluno/Disciplina)
-![Alt text](https://github.com/rikes/FotoChamada/blob/master/telas/Cadastros.PNG?raw=true "Cadastros")
-
-#### Fluxo Básico
-![Alt text](https://github.com/rikes/FotoChamada/blob/master/telas/Fluxo%20básico.PNG?raw=true "Fluxo Básico")
-
-#### Tela de Relatório de presença
-![Alt text](https://github.com/rikes/FotoChamada/blob/master/telas/Relatório.PNG?raw=true "Relatório")
-
-Link do Projeto das telas no balsamiq: https://fotochamada.mybalsamiq.com/projects/fotochamada/grid<br>
-
+![Alt text](https://github.com/discipbd2/topicos-trabalho/blob/master/balsamiq.png?raw=true "Title")
 ##### Projeto da Interação Humana
 apresentar diagrama de classes da IU com controladores e diagrama de sequências. Apresentar diagrama com estados de navegação.
 #### 2.2.3.  Projeto da Persistência de Dados
