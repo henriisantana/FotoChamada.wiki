@@ -1,15 +1,12 @@
 ## 2. Projeto de Sistemas:
 ### 2.1 Projeto Arquitetural 
 #### 2.1.1 Plataforma de Implementação e Tecnologias
-> Visual Studio 2015
-
-Plataforma de desenvolvimento para aplicações em C#. A escolha se deve ao fato de ser uma linguagem de maior conhecimento do grupo e por ter maior suporte para a utilização da API de detecção facial.
-> Face API - Microsoft Cognitive Services
-
-API para reconhecimento de características através da face. Essencial para o objetivo principal da aplicação.
-> MongoDB
-
-A API retorna um JSON com as informações do usuário, a princípio o MongoDB seria a melhor solução para o armazenamento dos dados.
+ Tecnologia | Descrição | Propósito | 
+| --- | --- | --- |
+IDE - Visual Studio 2015 | Principal plataforma de desenvolvimento para aplicações C# | Ambiente de desenvolvimento de todo o sistema | 
+| Face API - Microsoft Cognitive Services | API cognitiva desenvolvida pela Microsoft que provê uma série de recursos para identificação de  atributos em rostos | O sistema identificará rostos através de consultas pela API, que retornara um conjunto de atributos referente aquele rosto |
+| MongoDB | Banco de dados orientado a Documentos | Os resultados retornados através da Face API é um JSON, no qual o MongoDB trabalha muito bem.|
+| PostgreSQL | Banco de dados relacional _open-source_ | Registrar dados que foram gerados pelo usuário |
 
 #### 2.1.2 Atributos de Qualidade e Táticas
 
