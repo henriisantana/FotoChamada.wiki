@@ -3,10 +3,10 @@
 #### 2.1.1 Plataforma de Implementação e Tecnologias
 > Visual Studio 2015
 
-Plataforma de desenvolvimento para aplicações em C#.
+Plataforma de desenvolvimento para aplicações em C#. A escolha se deve ao fato de ser uma linguagem de maior conhecimento do grupo e por ter maior suporte para a utilização da API de detecção facial.
 > Face API - Microsoft Cognitive Services
 
-API para reconhecimento de características através da face.
+API para reconhecimento de características através da face. Essencial para o objetivo principal da aplicação.
 > MongoDB
 
 A API retorna um JSON com as informações do usuário, a princípio o MongoDB seria a melhor solução para o armazenamento dos dados.
