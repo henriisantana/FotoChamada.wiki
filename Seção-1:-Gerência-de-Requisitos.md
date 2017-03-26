@@ -29,27 +29,39 @@ A ideia inicial é solucionar este tipo de problema, o professor utilizaria o si
 
 | ID | Descrição | Prioridade | Pontos |
 | --- | --- | --- | --- |
-| RF01 | Eu, como professor gostaria de me cadastrar no sistema e receber uma mensagem de confirmação | alta| 5 |
-| RF02 | EU, como professor gostaria de cadastrar as disciplinas na qual eu lesiono. | alta | 5 |
-| RF03 | EU, como professor posso editar o registro de presenças. | média | 3 |
-| RF04 | EU, como professor posso excluir disciplinas na qual eu cadastrei. | média | 3 |
-| RF05 | O sistema  deverá gerar relatórios de presença | média | 3 |
+| RF01 | Eu, como professor, gostaria de me cadastrar no sistema. | alta| 5 |
+| RF02 | EU, como professor, gostaria de cadastrar as disciplinas na qual eu lesiono para aquele período/turma. | alta | 5 |
+| RF03 | Eu, como professor, desejo cadastrar uma turma referente a um semestre. | média | 3 |
+| RF04 | Eu, como professor, desejo cadastrar os alunos em uma determinada disciplina . | média | 3 |
+| RF05 | EU, como professor, posso excluir disciplinas na qual eu cadastrei. | média | 2 |
+| RF06 | Eu, como professor, desejo excluir uma turma cadastrada anteriormente. | média | 2 |
+| RF07 | Eu, como professor, desejo registrar a presença dos alunos utilizando recursos que capturam imagens . | alta | 5 |
+| RF08 | EU, como professor, posso editar o registro de presenças. | alta | 4 |
+| RF09 | Eu, como professor, desejo ao final do semestre obter um relatório com a relação de aluno e presença. | alta | 4 |
+
+
 
 ### 4.2	Requisitos Não Funcionais
 
 | ID | Descrição | Prioridade | Categoria | Escopo |
 | --- | --- | --- | --- | --- |
-| RNF01 | A interface do sistema será intuitiva | Must | 2 | Facilidade de Operação | Funcionalidade |
-| RNF02 | O usuário terá indicativo de login | Should | 3 | Segurança | Funcionalidade |
-| RNF03 | O sistema deverá retornar mensagens ao usuário em no máximo 2 segundos | Should | 3 | Eficiência de Tempo | Funcionalidade |
-| RNF04 | O relatório deverá seguir um padrão | Should | 3 | Facilidade de Operação | Funcionalidade |
+| RNF01 | A interface do sistema será objetiva e intuitiva | Alta | 2 | Facilidade de Operação | Funcionalidade |
+| RNF02 | O usuário terá indicativo de login. | Alta | 3 | Segurança | Sistema |
+| RNF03 | O sistema deverá retornar mensagens ao usuário em no máximo 2 segundos | Alta | 3 | Eficiência de Tempo | Sistema |
+| RNF04 | O relatório deverá seguir um padrão com informações do aluno, professor e disciplina em seu cabeçalho e seguir o formato de tabela. | Média | 3 | Facilidade de Operação | Funcionalidade |
+| RNF05 | Relatórios e interface do sistema devem ter o logo do Ifes. | Média | 3 | Designer | Funcionalidade |
+| RNF06 | O sistema deve  estar preparado para uma versão _mobile_ | Alta | 4 |  | Sistema |
 
 ### 4.3	Regras de Negócio
+
 
 | ID | Descrição | Prioridade | 
 | --- | --- | --- |
 | RN01 | O login do usuário expira com 5 minutos de inatividade ou ao fechar o sistema. | Alta |
-| RN02 | Relatórios devem ter o logo do Ifes campus Serra | Baixa |
+| RN02 | O aluno precisa ter 75% de presença para ser considerado aprovado por presença. | Alta |
+| RN03 | O aluno deve ter 0 ou um presença por dia. | Média |
+| RN04 | O professor estará relacionado a no máximo quatro disciplinas.  | Média |
+| RN05 | O relatório deverá ser em formado PDF. | Média |
 
 
 # Desenvolvimento do Sistema
