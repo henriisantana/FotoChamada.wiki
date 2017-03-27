@@ -20,7 +20,7 @@ IDE - Visual Studio 2015 | Principal plataforma de desenvolvimento para aplicaç
 
 
 #### 2.1.3 Arquitetura de Software
--apresentar diagrama UML da arquitetura do sistema. justificar as decisões tomadas.
+![Alt text](https://github.com/rikes/FotoChamada/blob/master/ArquiteturaSoftwareUML.png?raw=true "Menu")
 
 ### 2.2. Projeto Detalhado
 OBS: repetir as seções abaixo para cada subsistema
