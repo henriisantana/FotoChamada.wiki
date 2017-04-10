@@ -20,13 +20,20 @@ IDE - Visual Studio 2015 | Principal plataforma de desenvolvimento para aplicaç
 
 
 #### 2.1.3 Arquitetura de Software
-![Alt text](https://github.com/rikes/FotoChamada/blob/master/ArquiteturaSoftwareUML.png?raw=true "Menu")
+
+![Alt text](https://github.com/rikes/FotoChamada/blob/master/Diagramas/ArquiteturaSoftwareUML.png?raw=true "Arquitetura de Software")
 
 ### 2.2. Projeto Detalhado
 OBS: repetir as seções abaixo para cada subsistema
 #### 2.2.1.   Projeto da Lógica de Negócio
 ##### Projeto do Domínio
-apresentar diagrama de classes do domínio
+
+Atualmente, nos institutos federais espalhados pelo país, a chamada é realizar através de um sistema online. Esse sistema é utilizado por cada professor para registrar a presença dos alunas em uma determinada turma. Porém, o sistema quando instável ou quando ocorre falta de internet, causa transtorno nos professores para realizar uma chamada. Sendo assim, nós propomos uma solução que utiliza a foto tirada com os alunos da turma para realização da chamada do dia.
+
+No diagrama de classes abaixo, é apresentado o diagrama do domínio. Criamos a classe _Relatorio_  para exibirmos ao professor o percentual de presença de cada aluno por turma, por exemplo. Na classe _Aluno_ possuímos o atributo *foto* que indica o caminho onde está localizado a foto do rosto do aluno, para que na chamada possa ser feito o reconhecimento facial pelo aplicativo.
+
+![Alt text](https://github.com/rikes/FotoChamada/blob/master/Diagramas/DiagramaDominio.png?raw=true "Diagrama de Classes Domínio")
+
 ##### Projeto da Aplicação
 apresentar diagramas de sequência e mapeamento dos casos de uso para classes
 #### 2.2.2. Projeto da Interface com Usuário
