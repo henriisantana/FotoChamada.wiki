@@ -14,5 +14,6 @@ OBS: organize o diário para que não se misture com a documentação. de prefer
 https://help.github.com/articles/basic-writing-and-formatting-syntax/
 
 
->TEMPLATE
+>TEMPLATE:
+
 https://github.com/trabalhointegrado5periodo/template
