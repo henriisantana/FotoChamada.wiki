@@ -88,10 +88,10 @@ Registrar Presença
 #### Diagrama casos de uso
 ![DiagramaCasoUso.png](https://github.com/rikes/FotoChamada/blob/master/Diagramas/DiagramaCasoUso.png?raw=true "Caso de Uso 1")
 
-### 1.3  Modelagem Estrutural (Modelo Conceitual)
+### 1.3  Modelagem Estrutural
 
-ATENÇÃO: USAR Notação Entidade-Relacionamentos se estiver fazendo BD2 e o **diagrama de classes** se estiver fazendo Projeto de Sistemas
-![Alt text](https://github.com/discipbd2/topicos-trabalho/blob/master/sample_MC.png?raw=true "Modelo Conceitual")
+#### Modelo Conceitual do Sistema
+![DiagramaAnalise.png](https://github.com/rikes/FotoChamada/blob/master/Diagramas/DiagramaAnalise.png?raw=true "Modelo Conceitual")
 
 ### 1.4  Modelagem Comportamental
 
