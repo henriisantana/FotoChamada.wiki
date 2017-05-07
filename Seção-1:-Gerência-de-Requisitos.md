@@ -70,9 +70,23 @@ A ideia inicial é solucionar este tipo de problema, o professor utilizaria o si
 
 ### 1.1 Subsistemas
 
-![DiagramaSubSistema.png](https://github.com/rikes/FotoChamada/tree/master/Diagramas/DiagramaSubSistema.png?raw=true "Subsistema")
+![DiagramaSubSistema.png](https://github.com/rikes/FotoChamada/blob/master/Diagramas/DiagramaSubSistema.png?raw=true "Subsistema")
 
-### 1.2 Modelagem de Casos de uso inserir diagramas dos Casos de Uso (UML) e descrever brevemente.
+### 1.2 Casos de Uso
+#### Caso de Uso do Subsistema controleProfessor:
+
+Registrar Presença
+
+    1. O professor faz login no sistema.
+    2. O professor seleciona a turma que será registrada a presença.
+    3. O professor informa o modo de registro de chamada:
+        3.a. Utilizar a câmera.
+        3.b. Carregar uma imagem.
+    4. O sistema registra a presença dos alunos cadastrados que estão na imagem.
+    5. O sistema retorna uma mensagem de sucesso e volta para tela da turma selecionada.
+
+#### Diagrama casos de uso
+![DiagramaCasoUso.png](https://github.com/rikes/FotoChamada/blob/master/Diagramas/DiagramaCasoUso.png?raw=true "Caso de Uso 1")
 
 ### 1.3  Modelagem Estrutural (Modelo Conceitual)
 
