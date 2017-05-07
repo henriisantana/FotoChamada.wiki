@@ -95,7 +95,7 @@ Registrar Presença
 
 ### 1.4  Modelagem Comportamental
 
--inserir principais diagramas comportamentais da análise (principalmente, estados)
+![DiagramaEstadoRegistrarPresen%C3%A7a.png](https://github.com/rikes/FotoChamada/blob/master/Diagramas/DiagramaEstadoRegistrarPresen%C3%A7a.png?raw=true "Modelo Comportamental")
 
 ### 1.5  Dicionário de Dados
 
