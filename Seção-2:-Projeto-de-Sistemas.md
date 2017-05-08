@@ -23,38 +23,53 @@ IDE - Visual Studio 2015 | Principal plataforma de desenvolvimento para aplicaç
 
 O padrão MVC foi utilizado em nosso trabalho para separar o modo como à informação é processada do usuário/cliente. Como mostra o diagrama abaixo, o nosso projeto ficou dividido em 5 camadas. Na camada CIU ficam a interface do sistema, que é responsável por toda a comunicação direta com o usuário final. Na camada CCI temos a parte de controle do sistema, que é responsável por controlar toda a informação que vem da camada acima (CIU) e distribuir para as classes que tratam a lógica de negócio. A camada Model é dividida em outras três camadas: CDP, CGT, CGD. Na camada CDP temos todo o mapeamento do domínio do problema. Na camada CGT temos a lógica de negócio, ou seja, onde será tratado o problema. E por fim, na camada CGD possuímos toda a comunicação com a parte de persistência dos dados. Com a divisão do sistema em camadas a manutenção do código fica mais simples, já que cada função é designada em uma parte estabelecida.
 
+##### Arquitetura
 ![Alt text](https://github.com/rikes/FotoChamada/blob/master/Diagramas/ArquiteturaSoftwareUML.png?raw=true "Arquitetura de Software")
 
 ### 2.2. Projeto Detalhado
 OBS: repetir as seções abaixo para cada subsistema
 #### 2.2.1.   Projeto da Lógica de Negócio
-##### Projeto do Domínio
+
+#### Projeto do Domínio
 
 Atualmente, nos institutos federais espalhados pelo país, a chamada é realizar através de um sistema online. Esse sistema é utilizado por cada professor para registrar a presença dos alunas em uma determinada turma. Porém, o sistema quando instável ou quando ocorre falta de internet, causa transtorno nos professores para realizar uma chamada. Sendo assim, nós propomos uma solução que utiliza a foto tirada com os alunos da turma para realização da chamada do dia.
 
-No diagrama de classes abaixo, é apresentado o diagrama do domínio. Criamos a classe _Relatorio_  para exibirmos ao professor o percentual de presença de cada aluno por turma, por exemplo. Na classe _Aluno_ possuímos o atributo *foto* que indica o caminho onde está localizado a foto do rosto do aluno, para que na chamada possa ser feito o reconhecimento facial pelo aplicativo.
+No diagrama de classes abaixo, é apresentado o diagrama do domínio. O modelo foi totalmente modelado pensando na orientação a objetos na qual temos _Docente_ e _Discente_ herdando características de Pessoa, temos também o relacionamento entre diversas classes.
 
-![Alt text](https://github.com/rikes/FotoChamada/blob/master/Diagramas/DiagramaDominio.png?raw=true "Diagrama de Classes Domínio")
+##### FotoChamada - Diagrama de classes
+[![Foto Chamada.png](https://s5.postimg.org/ga50ygj1j/Foto_Chamada.png)](https://postimg.org/image/mb2pvj5nn/)
 
-##### Projeto da Aplicação
-apresentar diagramas de sequência e mapeamento dos casos de uso para classes
+
+####  Projeto da Aplicação
+Nesta etapa apresentamos as principais ações realizadas pelo usuário acessando o sistema, o diagrama de sequência visa mostrar um fluxo básico de um caso de uso. Este diagrama vai demonstrator a interação do sistema em um possível cenário real, através de classes, métodos e usuários do sistema.
+
+##### Diagrama de Sequência - Registrar Presença
+[![Registrar presença.png](https://s5.postimg.org/lo8ejqy5j/Registrar_presen_a.png)](https://postimg.org/image/v8s16mnhf/)
+
+##### Diagrama de Sequência - Gerar Relatório 
+[![Gerar relatório.png](https://s5.postimg.org/lzpuwielj/Gerar_relat_rio.png)](https://postimg.org/image/yr4130odf/)
+
+##### Diagrama de Sequência - Cadastro de Disciplina
+[![Cadastro de disciplina.png](https://s5.postimg.org/mmk68am3r/Cadastro_de_disciplina.png)](https://postimg.org/image/3u8b4pppf/)
+
+
 #### 2.2.2. Projeto da Interface com Usuário
-##### Projeto da Visão
+#### Projeto da Visão
 Abaixo apresentamos os protótipos de telas do sistema FotoChamada <br>
 
-#### Tela de Login
+##### Tela de Login
 ![Alt text](https://github.com/rikes/FotoChamada/blob/master/telas/Login.PNG?raw=true "Login")
 
-#### Tela do Menu Principal
+##### Tela do Menu Principal
 ![Alt text](https://github.com/rikes/FotoChamada/blob/master/telas/Menu.PNG?raw=true "Menu")
 
-#### Tela de cadastros (Aluno/Disciplina)
+##### Tela de cadastros (Aluno/Disciplina)
 ![Alt text](https://github.com/rikes/FotoChamada/blob/master/telas/Cadastros.PNG?raw=true "Cadastros")
 
-#### Fluxo Básico
+##### Fluxo Básico
 ![Alt text](https://github.com/rikes/FotoChamada/blob/master/telas/Fluxo%20básico.PNG?raw=true "Fluxo Básico")
 
-#### Tela de Relatório de presença
+##### Tela de Relatório de presença
 ![Alt text](https://github.com/rikes/FotoChamada/blob/master/telas/Relatório.PNG?raw=true "Relatório")
 
 Link do Projeto das telas no balsamiq: https://fotochamada.mybalsamiq.com/projects/fotochamada/grid<br>
@@ -70,9 +85,5 @@ apresentar classes de acesso ao banco de dados. apresentar diagramas de sequênc
 
 No diagrama abaixo é destacado o padrão de projeto método fábrica que foi utilizado para melhorar a coesão e diminiuir o acoplamento entre as clases do sistema. O pode-se notar a classe FabricaDeFormatos cria os objetos FormatoPng, FormatoJpeg e FormatoGif tirando a dependencia entre a classes Main e essas classes. Vale ressaltar que o padrão utiliza um Interface Formato para diminiuir o acoplamento entre as classes.
 
+##### Fábrica
 ![Alt text](https://github.com/felipefo/poo2/blob/master/Padroes_de_Projeto/Cria%C3%A7%C3%A3o/metodo_fabrica/ImagemMetodoFabrica/padrao_metodo_fabrica_conversao_imagem.png)
-
-
-O padrão foi utilizado para resolver o problema de .....
-
-O padrão foi utilizado para resolver o problema de .....
