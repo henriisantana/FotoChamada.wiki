@@ -2,7 +2,7 @@ o grupo deve apresentar semanalmente um relato da atividade do grupo. O relato p
 
 OBS: organize o diário para que não se misture com a documentação. de preferência, coloque-o em outra página.
 
-
+Trabalho 2 - Final: Grupo gastou algumas boas horas entre o dia 04/05 e 07/05 para solucionar o trabalho. Ficamos surpreso pela exigência em entregar parte do código já funcionando nesta etapa. O restante do trabalho conseguimos lidar, algumas dúvidas surgiram, mas logo foram sanadas após a leitura de pequenos artigos.
 
 
 
