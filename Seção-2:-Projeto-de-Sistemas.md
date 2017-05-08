@@ -21,6 +21,8 @@ IDE - Visual Studio 2015 | Principal plataforma de desenvolvimento para aplicaç
 
 #### 2.1.3 Arquitetura de Software
 
+O padrão MVC foi utilizado em nosso trabalho para separar o modo como à informação é processada do usuário/cliente. Como mostra o diagrama abaixo, o nosso projeto ficou dividido em 5 camadas. Na camada CIU ficam a interface do sistema, que é responsável por toda a comunicação direta com o usuário final. Na camada CCI temos a parte de controle do sistema, que é responsável por controlar toda a informação que vem da camada acima (CIU) e distribuir para as classes que tratam a lógica de negócio. A camada Model é dividida em outras três camadas: CDP, CGT, CGD. Na camada CDP temos todo o mapeamento do domínio do problema. Na camada CGT temos a lógica de negócio, ou seja, onde será tratado o problema. E por fim, na camada CGD possuímos toda a comunicação com a parte de persistência dos dados. Com a divisão do sistema em camadas a manutenção do código fica mais simples, já que cada função é designada em uma parte estabelecida.
+
 ![Alt text](https://github.com/rikes/FotoChamada/blob/master/Diagramas/ArquiteturaSoftwareUML.png?raw=true "Arquitetura de Software")
 
 ### 2.2. Projeto Detalhado
