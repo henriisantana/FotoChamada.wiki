@@ -37,11 +37,11 @@ Atualmente, nos institutos federais espalhados pelo país, a chamada é realizar
 No diagrama de classes abaixo, é apresentado o diagrama do domínio. O modelo foi totalmente modelado pensando na orientação a objetos na qual temos _Docente_ e _Discente_ herdando características de Pessoa, temos também o relacionamento entre diversas classes.
 
 ##### FotoChamada - Diagrama de classes
-[![Foto Chamada.png](https://s5.postimg.org/ga50ygj1j/Foto_Chamada.png)](https://postimg.org/image/mb2pvj5nn/)
+[![Classe- Foto Chamada.png](https://s5.postimg.org/gxmrqbqef/Classe-_Foto_Chamada.png)](https://postimg.org/image/vtlaxx1sz/)
 
 
 ####  Projeto da Aplicação
-Nesta etapa apresentamos as principais ações realizadas pelo usuário acessando o sistema, o diagrama de sequência visa mostrar um fluxo básico de um caso de uso. Este diagrama vai demonstrator a interação do sistema em um possível cenário real, através de classes, métodos e usuários do sistema.
+Nesta etapa apresentamos as principais ações realizadas pelo usuário acessando o sistema, o diagrama de sequência visa mostrar um fluxo básico de um caso de uso, enquanto o diagrama de estados visa demonstrar a situação dos objetos ao longo do uso do sistema . Este diagrama vai demonstrator a interação do sistema em um possível cenário real, através de classes, métodos e usuários do sistema.
 
 ##### Diagrama de Sequência - Registrar Presença
 [![Registrar presença.png](https://s5.postimg.org/lo8ejqy5j/Registrar_presen_a.png)](https://postimg.org/image/v8s16mnhf/)
@@ -51,6 +51,13 @@ Nesta etapa apresentamos as principais ações realizadas pelo usuário acessand
 
 ##### Diagrama de Sequência - Cadastro de Disciplina
 [![Cadastro de disciplina.png](https://s5.postimg.org/mmk68am3r/Cadastro_de_disciplina.png)](https://postimg.org/image/3u8b4pppf/)
+
+#### Diagrama de Sequência - Alterar registro de chamada
+Neste último diagrama de sequência demonstramos como um aluno pode requisitar a alteração de um registro de chamado realizado pelo professor. O objetivo é ter um formulário para o aluno justificar a sua falta, seja por não estar na sala no momento da aula ou por erro do sistema ao não conseguir identificar o usuário.
+[![Sequencia - Alterar Registro de chamada.png](https://s5.postimg.org/4k9xjf0pz/Sequencia_-_Alterar_Registro_de_chamada.png)](https://postimg.org/image/nclsmzx43/)
+
+#### Diagrama de Estados - Alterar registro de chamada
+[![Digrama de estados - aluno.png](https://s5.postimg.org/span14l0n/Digrama_de_estados_-_aluno.png)](https://postimg.org/image/zfr4ak86b/)
 
 
 #### 2.2.2. Projeto da Interface com Usuário
