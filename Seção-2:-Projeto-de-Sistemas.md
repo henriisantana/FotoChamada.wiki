@@ -57,7 +57,7 @@ Nesta etapa apresentamos as principais ações realizadas pelo usuário acessand
 Neste último diagrama de sequência demonstramos como um aluno pode requisitar a alteração de um registro de chamado realizado pelo professor. O objetivo é ter um formulário para o aluno justificar a sua falta, seja por não estar na sala no momento da aula ou por erro do sistema ao não conseguir identificar o usuário.
 [![Sequencia - Alterar Registro de chamada.png](https://s5.postimg.org/4k9xjf0pz/Sequencia_-_Alterar_Registro_de_chamada.png)](https://postimg.org/image/nclsmzx43/)
 
-### Diagrama de sequência - Identificar alunos
+#### Diagrama de sequência - Identificar alunos
 
 Neste último diagrama de sequência demonstramos... utilizando: Bondary, Control, Entity, DAO
 
