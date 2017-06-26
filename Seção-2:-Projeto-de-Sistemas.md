@@ -37,7 +37,7 @@ Atualmente, nos institutos federais espalhados pelo país, a chamada é realizar
 No diagrama de classes abaixo, é apresentado o diagrama do domínio. O modelo foi totalmente modelado pensando na orientação a objetos na qual temos _Docente_ e _Discente_ herdando características de Pessoa, temos também o relacionamento entre diversas classes.
 
 ##### FotoChamada - Diagrama de classes
-[![Classe- Foto Chamada.png](https://s5.postimg.org/gxmrqbqef/Classe-_Foto_Chamada.png)](https://postimg.org/image/vtlaxx1sz/)
+[![Diagrama de classes.png](https://s5.postimg.org/8tzu0c3mv/Diagrama_de_classes.png)](https://postimg.org/image/r9kaxqhr7/)
 
 
 ####  Projeto da Aplicação
@@ -57,9 +57,13 @@ Nesta etapa apresentamos as principais ações realizadas pelo usuário acessand
 Neste último diagrama de sequência demonstramos como um aluno pode requisitar a alteração de um registro de chamado realizado pelo professor. O objetivo é ter um formulário para o aluno justificar a sua falta, seja por não estar na sala no momento da aula ou por erro do sistema ao não conseguir identificar o usuário.
 [![Sequencia - Alterar Registro de chamada.png](https://s5.postimg.org/4k9xjf0pz/Sequencia_-_Alterar_Registro_de_chamada.png)](https://postimg.org/image/nclsmzx43/)
 
+
+
 #### Diagrama de sequência - Identificar alunos
 
-Neste último diagrama de sequência demonstramos... utilizando: Bondary, Control, Entity, DAO
+Neste último diagrama de sequência demonstramos como o nosso sistema faz a identificação da pessoa. Importante dizer que ele não diz quem é a pessoa, pois ainda não foi realizada a persistência dos dados, ele identifica se há pessoas na foto, desenhando assim um retângulo sobre seu rosto. A identificação pode ser feita tanto carregando uma imagem como utilizando a câmera do dispositivo, lembrando que se trata de uma aplicação Universal App, podendo funcionar em toda a plataforma Microsoft (xbox, Windows Phone 10, Windows 10, Surface).
+
+[![Sequencia - Identificar pessoas.png](https://s5.postimg.org/bcq4ereqv/Sequencia_-_Identificar_pessoas.png)](https://postimg.org/image/5bsfhos4j/)
 
 #### Diagrama de Estados - Alterar registro de chamada
 [![Digrama de estados - aluno.png](https://s5.postimg.org/span14l0n/Digrama_de_estados_-_aluno.png)](https://postimg.org/image/zfr4ak86b/)
