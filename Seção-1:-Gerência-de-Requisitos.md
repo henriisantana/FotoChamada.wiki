@@ -77,11 +77,16 @@ A ideia inicial é solucionar este tipo de problema, o professor utilizaria o si
 
 Registrar Presença
 
-    1. O professor faz login no sistema.
+    1. O professor deseja acessar o sitema.
     2. O professor seleciona a turma que será registrada a presença.
     3. O professor informa o modo de registro de chamada:
         3.a. Utilizar a câmera.
         3.b. Carregar uma imagem.
+    3.1 O professor não selecionou nenhuma imagem:
+        3.a O professor clica no botão registrar presença.
+        3.b O sistema deve enviar uma mensagem informando que não arquivo carregado.
+    3.2 O sistema não reconheceu nenhum pessoa na foto:
+        3.a O sistema deve enviar uma mensagem informando que não foram identificado rostos naquela foto carregada.
     4. O sistema registra a presença dos alunos cadastrados que estão na imagem.
     5. O sistema retorna uma mensagem de sucesso e volta para tela da turma selecionada.
 
