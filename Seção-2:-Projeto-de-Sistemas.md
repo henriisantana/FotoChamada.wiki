@@ -39,7 +39,7 @@ Atualmente, nos institutos federais espalhados pelo país, a chamada é realizar
 No diagrama de classes abaixo, é apresentado o diagrama do domínio. O modelo foi totalmente modelado pensando na orientação a objetos na qual temos _Docente_ e _Discente_ herdando características de Pessoa, temos também o relacionamento entre diversas classes.
 
 ##### FotoChamada - Diagrama de classes
-[![Diagrama de classes.png](https://s5.postimg.org/8tzu0c3mv/Diagrama_de_classes.png)](https://postimg.org/image/r9kaxqhr7/)
+[![Diagrama de classes.png](https://s5.postimg.org/c24tkajc7/Diagrama_de_classes.png)](https://postimg.org/image/w9i9clgtf/)
 
 
 ####  Projeto da Aplicação
