@@ -8,7 +8,13 @@ Trabalho 2 - Final: Grupo gastou algumas boas horas entre o dia 04/05 e 07/05 pa
 
 Nesta última entrega do trabalho (28/06/2017), foram realizadas as seguintes alterações no trabalho:
 
-* 
+* Diagrama de classes;
+* Modelo lógico do banco de dados;
+* Exceções no caso de uso;
+* Alteração no texto da parte 2 (projeto detalhado);
+* Diagrama de sequência;
+* Código Fonte atualizado;
+
 
 
 
