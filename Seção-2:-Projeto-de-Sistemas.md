@@ -72,9 +72,6 @@ Abaixo apresentamos os protótipos de telas do sistema FotoChamada <br>
 ##### Tela de Login
 ![Alt text](https://github.com/rikes/FotoChamada/blob/master/telas/Login.PNG?raw=true "Login")
 
-##### Tela do Menu Principal
-![Alt text](https://github.com/rikes/FotoChamada/blob/master/telas/Menu.PNG?raw=true "Menu")
-
 ##### Tela de cadastros (Aluno/Disciplina)
 ![Alt text](https://github.com/rikes/FotoChamada/blob/master/telas/Cadastros.PNG?raw=true "Cadastros")
 
