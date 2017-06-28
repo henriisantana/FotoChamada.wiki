@@ -98,11 +98,7 @@ Registrar Presença
 #### Modelo Conceitual do Sistema
 ![DiagramaAnalise.png](https://github.com/rikes/FotoChamada/blob/master/Diagramas/DiagramaAnalise.png?raw=true "Modelo Conceitual")
 
-### 1.4  Modelagem Comportamental
-
-![DiagramaEstadoRegistrarPresen%C3%A7a.png](https://github.com/rikes/FotoChamada/blob/master/Diagramas/DiagramaEstadoRegistrarPresen%C3%A7a.png?raw=true "Modelo Comportamental")
-
-### 1.5  Dicionário de Dados
+### 1.4  Dicionário de Dados
 
 [classe/entidade]: [descrição da classe]
     
