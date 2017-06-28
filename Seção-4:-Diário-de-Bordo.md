@@ -14,6 +14,7 @@ Nesta última entrega do trabalho (28/06/2017), foram realizadas as seguintes al
 * Alteração no texto da parte 2 (projeto detalhado);
 * Diagrama de sequência;
 * Código Fonte atualizado;
+* Print do Sistema;
 
 
 
