@@ -83,6 +83,12 @@ Abaixo apresentamos os protótipos de telas do sistema FotoChamada <br>
 
 Link do Projeto das telas no balsamiq: https://fotochamada.mybalsamiq.com/projects/fotochamada/grid<br>
 
+#### Tela do projeto
+A imagem a seguir mostra o protótipo do sistema, onde temos uma tela com opção de carregar uma imagem ou tira-lá utilizando a câmera do dispositivo. Ao lado da foto há um campo para exibir informações, a ideia é exibir as pessoas identificadas na foto carregada, nesta fase atual do projeto conseguimos implementar a identificação dos rostos e sua expressão.
+
+[![PrintScreen Tela.png](https://s5.postimg.org/ad4x3pief/Print_Screen_Tela.png)](https://postimg.org/image/rqf7ikdpf/)
+ 
+
 ##### Projeto da Interação Humana
 
 Conforme descrito na seção sobre a arquitetura do sistemas, optamos por utilizar o padrão MVC (Model-View-Controler). Sendo assim, conforme os diagramas abaixo, separamos as classes em diferentes níveis. Os diagramas abaixo representam as classes de visão, controle e as classes responsáveis pelo gerenciamento das tarefas. 
