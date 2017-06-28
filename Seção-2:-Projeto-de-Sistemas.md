@@ -103,15 +103,21 @@ Optamos por utilizar apenas uma classe controladora em cada subsistema, visto qu
 
 #### 2.2.3.  Projeto da Persistência de Dados
 
-Para persistir os objetos do sistema iremos utilizar um banco de dados relacional, utilizando a API **OLE DB** desenvolvida pela Microsoft. Essa API representa uma biblioteca de interface COM que permite o acesso universal a diversas fontes de dados. Optamos por utilizar o Padrão DAO, e utilizamos a interface GenericDAO, apresentado no modelo abaixo, que já trata os principais comportamentos das classes de persistência (incluir, alterar e deletar). Usando esse padrão cada classe a ser persistida tem uma classe de persistência equivalente, responsável pela interação com o banco de dados relacional. A Figura abaixo mostra o projeto de persistência de Dados do sistema.
+Para persistir os objetos do sistema iremos utilizar um banco de dados relacional, utilizando a API **OLE DB** desenvolvida pela Microsoft. Essa API representa uma biblioteca de interface COM que permite o acesso universal a diversas fontes de dados. Optamos por utilizar o Padrão DAO, e utilizamos a interface GenericDAO, apresentado no modelo abaixo, que já trata os principais comportamentos das classes de persistência (incluir, alterar e deletar). Usando esse padrão cada classe a ser persistida tem uma classe de persistência equivalente, responsável pela interação com o banco de dados relacional. A Figura abaixo mostra o projeto de persistência de Dados do sistema e o modelo lógico do banco de dados.
 
 ![Alt text](https://github.com/rikes/FotoChamada/blob/master/Diagramas/DiagramaPersistencia.png?raw=true "Diagrama de Persistência de dados")
+
+##### Modelo lógico
+[![Modelo lógico - Fotochamada.png](https://s5.postimg.org/62q984dbb/Modelo_l_gico_-_Fotochamada.png)](https://postimg.org/image/bqwjz0hnn/)
+
+O script de inserção das tabelas se encontra no link abaixo:
+[Script Banco de Dados - FotoChamada](https://github.com/rikes/FotoChamada/blob/master/createScript.sql)
 
 #### 2.4.   Padrões
 ##### Padrões Arquiteturais
 ##### Padrões de Projeto
 
-No diagrama abaixo é destacado o padrão de projeto método fábrica que foi utilizado para melhorar a coesão e diminiuir o acoplamento entre as clases do sistema. O pode-se notar a classe FabricaDeFormatos cria os objetos FormatoPng, FormatoJpeg e FormatoGif tirando a dependencia entre a classes Main e essas classes. Vale ressaltar que o padrão utiliza um Interface Formato para diminiuir o acoplamento entre as classes.
+No diagrama abaixo é destacado o padrão de projeto método fábrica que foi utilizado para melhorar a coesão e diminuir o acoplamento entre as clases do sistema. O pode-se notar a classe FabricaDeFormatos cria os objetos FormatoPng, FormatoJpeg e FormatoGif tirando a dependencia entre a classes Main e essas classes. Vale ressaltar que o padrão utiliza um Interface Formato para diminiuir o acoplamento entre as classes.
 
 ##### Fábrica
 ![Alt text](https://github.com/felipefo/poo2/blob/master/Padroes_de_Projeto/Cria%C3%A7%C3%A3o/metodo_fabrica/ImagemMetodoFabrica/padrao_metodo_fabrica_conversao_imagem.png)
