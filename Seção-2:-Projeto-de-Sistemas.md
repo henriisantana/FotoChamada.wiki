@@ -106,6 +106,8 @@ Optamos por utilizar apenas uma classe controladora em cada subsistema, visto qu
 
 #### 2.2.3.  Projeto da Persistência de Dados
 
+Para persistir os objetos do sistema iremos utilizar um banco de dados relacional, utilizando a API **OLE DB** desenvolvida pela Microsoft. Essa API representa uma biblioteca de interface COM que permite o acesso universal a diversas fontes de dados. Optamos por utilizar o Padrão DAO, e utilizamos a interface GenericDAO, apresentado no modelo abaixo, que já trata os principais comportamentos das classes de persistência (incluir, alterar e deletar). Usando esse padrão cada classe a ser persistida tem uma classe de persistência equivalente, responsável pela interação com o banco de dados relacional. A Figura abaixo mostra o projeto de persistência de Dados do sistema.
+
 ![Alt text](https://github.com/rikes/FotoChamada/blob/master/Diagramas/DiagramaPersistencia.png?raw=true "Diagrama de Persistência de dados")
 
 #### 2.4.   Padrões
