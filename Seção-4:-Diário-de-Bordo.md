@@ -4,7 +4,11 @@ OBS: organize o diário para que não se misture com a documentação. de prefer
 
 Trabalho 2 - Final: Grupo gastou algumas boas horas entre o dia 04/05 e 07/05 para solucionar o trabalho. Ficamos surpreso pela exigência em entregar parte do código já funcionando nesta etapa. O restante do trabalho conseguimos lidar, algumas dúvidas surgiram, mas logo foram sanadas após a leitura de pequenos artigos.
 
+#### Última revisão
 
+Nesta última entrega do trabalho (28/06/2017), foram realizadas as seguintes alterações no trabalho:
+
+* 
 
 
 
